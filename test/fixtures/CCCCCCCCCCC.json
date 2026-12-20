@@ -1,0 +1,8 @@
+{
+  "videoId": "CCCCCCCCCCC",
+  "title": "test C",
+  "cues": [
+    { "start": 0.5, "end": 9.0, "text": "סרטון שלישי, כתובית א" },
+    { "start": 9.0, "end": 20.0, "text": "סרטון שלישי, כתובית ב" }
+  ]
+}
