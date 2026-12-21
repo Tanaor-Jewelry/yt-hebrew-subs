@@ -9,8 +9,8 @@
 // @connect      raw.githubusercontent.com
 // @run-at       document-idle
 // @noframes
-// @updateURL    https://raw.githubusercontent.com/__OWNER__/yt-hebrew-subs/main/youtube-hebrew-subs.user.js
-// @downloadURL  https://raw.githubusercontent.com/__OWNER__/yt-hebrew-subs/main/youtube-hebrew-subs.user.js
+// @updateURL    https://raw.githubusercontent.com/Tanaor-Jewelry/yt-hebrew-subs/main/youtube-hebrew-subs.user.js
+// @downloadURL  https://raw.githubusercontent.com/Tanaor-Jewelry/yt-hebrew-subs/main/youtube-hebrew-subs.user.js
 // ==/UserScript==
 
 /* Notes:
@@ -22,7 +22,7 @@
 (function () {
   'use strict';
 
-  const SUBS_BASE = 'https://raw.githubusercontent.com/__OWNER__/yt-hebrew-subs/main/subs/';
+  const SUBS_BASE = 'https://raw.githubusercontent.com/Tanaor-Jewelry/yt-hebrew-subs/main/subs/';
   const STORE_KEY = 'ytHebSubsEnabled';
   const MSG_MISSING = 'אין תרגום לסרטון הזה עדיין';
   const MSG_ERROR = 'שגיאה בטעינת התרגום. בדוק חיבור לאינטרנט';

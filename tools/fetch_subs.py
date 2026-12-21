@@ -20,6 +20,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
 MAX_CHUNK = 6.5     # seconds
 PAUSE_BREAK = 0.7   # seconds of silence that ends a chunk

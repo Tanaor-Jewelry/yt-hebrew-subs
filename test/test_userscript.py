@@ -15,7 +15,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "test" / "site"
 FIX = ROOT / "test" / "fixtures"
-USERSCRIPT = (ROOT / "youtube-hebrew-subs.user.js").read_text(encoding="utf-8").replace("__OWNER__", "testowner")
+USERSCRIPT = (ROOT / "youtube-hebrew-subs.user.js").read_text(encoding="utf-8").replace("Tanaor-Jewelry", "testowner")
 CUES_A = json.loads((FIX / "AAAAAAAAAAA.json").read_text(encoding="utf-8"))["cues"]
 CUES_C = json.loads((FIX / "CCCCCCCCCCC.json").read_text(encoding="utf-8"))["cues"]
 MISSING_MSG = "אין תרגום לסרטון הזה עדיין"

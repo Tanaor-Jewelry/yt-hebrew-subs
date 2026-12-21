@@ -14,6 +14,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
 MAX_LINE = 42        # characters per line
 MAX_DUR = 7.5        # seconds (warning)
